@@ -1,0 +1,9 @@
+=== LISTE DES APPAREILS IOT EXPORTÉE ===
+Exporté le : Sat Dec 27 00:12:33 WEST 2025
+----------------------------------------
+Nom: TempSalon       | Type: Capteur      | État: CONNECTÉ
+Nom: TempChambre     | Type: Capteur      | État: CONNECTÉ
+Nom: HumCuisine      | Type: Camera       | État: CONNECTÉ
+Nom: LumiereSalon    | Type: Actionneur   | État: DÉCONNECTÉ
+Nom: VoletCuisine    | Type: Camera       | État: CONNECTÉ
+Nom: VentilSalleBain | Type: Camera       | État: CONNECTÉ

@@ -1,0 +1,47 @@
+[
+  {
+    "type": "CapteurTemperature",
+    "nom": "TempSalon",
+    "connecte": true
+  },
+  {
+    "type": "CapteurTemperature",
+    "nom": "TempChambre",
+    "connecte": true
+  },
+  {
+    "type": "CameraIP",
+    "nom": "HumCuisine",
+    "connecte": true
+  },
+  {
+    "type": "ActionneurLumiere",
+    "nom": "LumiereSalon",
+    "connecte": false
+  },
+  {
+    "type": "CameraIP",
+    "nom": "VoletCuisine",
+    "connecte": true
+  },
+  {
+    "type": "CameraIP",
+    "nom": "VentilSalleBain",
+    "connecte": true
+  },
+  {
+    "type": "CapteurHumidite",
+    "nom": "HumCuisine",
+    "connecte": true
+  },
+  {
+    "type": "ActionneurVolet",
+    "nom": "VoletCuisine",
+    "connecte": true
+  },
+  {
+    "type": "ActionneurVentilation",
+    "nom": "VentilSalleBain",
+    "connecte": true
+  }
+]

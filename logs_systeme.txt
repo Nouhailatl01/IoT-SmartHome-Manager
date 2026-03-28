@@ -1,0 +1,45 @@
+[2026-01-07 14:58:27] <ACTION> Configuration système affichée
+[2026-01-07 14:58:27] <ACTION> Appareil 'TempSalon' (Capteur) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <ACTION> Appareil 'TempChambre' (Capteur) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <ACTION> Appareil 'HumCuisine' (Camera) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <ACTION> Appareil 'LumiereSalon' (Actionneur) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <ACTION> Appareil 'VoletCuisine' (Camera) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <ACTION> Appareil 'VentilSalleBain' (Camera) ajouté
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 14:58:27] <IMPORT/EXPORT> Données initiales chargées depuis appareils.json
+[2026-01-07 14:58:49] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 14:59:23] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:02:05] <IMPORT/EXPORT> Appareils chargés depuis appareils_sauvegarde.json (6 appareils)
+[2026-01-07 15:02:06] <ACTION> Configuration système affichée
+[2026-01-07 15:02:06] <IMPORT/EXPORT> Données initiales chargées depuis appareils.json
+[2026-01-07 15:02:42] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:05:00] <IMPORT/EXPORT> Appareils chargés depuis appareils_sauvegarde.json (6 appareils)
+[2026-01-07 15:05:00] <ACTION> Configuration système affichée
+[2026-01-07 15:05:00] <ACTION> Appareil 'HumCuisine' (CapteurHumidite) ajouté
+[2026-01-07 15:05:00] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 15:05:00] <ACTION> Appareil 'VoletCuisine' (ActionneurVolet) ajouté
+[2026-01-07 15:05:00] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 15:05:00] <ACTION> Appareil 'VentilSalleBain' (ActionneurVentilation) ajouté
+[2026-01-07 15:05:00] <IMPORT/EXPORT> Appareils sauvegardés dans appareils_sauvegarde.json
+[2026-01-07 15:05:00] <IMPORT/EXPORT> Données initiales chargées depuis appareils.json
+[2026-01-07 15:05:24] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:07:57] <IMPORT/EXPORT> Appareils chargés depuis appareils_sauvegarde.json (9 appareils)
+[2026-01-07 15:07:57] <ACTION> Configuration système affichée
+[2026-01-07 15:07:57] <IMPORT/EXPORT> Données initiales chargées depuis appareils.json
+[2026-01-07 15:08:11] <ERREUR> Actionneur déjà connecté
+[2026-01-07 15:08:17] <DECONNEXION> Appareil 'TempSalon (CapteurTemperature)' déconnecté
+[2026-01-07 15:08:22] <CONNEXION> Appareil 'TempSalon (CapteurTemperature)' connecté
+[2026-01-07 15:08:24] <DECONNEXION> Appareil 'TempSalon (CapteurTemperature)' déconnecté
+[2026-01-07 15:09:13] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:09:15] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:09:17] <ERREUR> Impossible : appareil introuvable
+[2026-01-07 15:10:32] <ERREUR> Actionneur déjà connecté
+[2026-01-07 15:10:34] <DECONNEXION> Appareil 'VoletCuisine (ActionneurVolet)' déconnecté
+[2026-03-28 15:29:16] <IMPORT/EXPORT> Appareils chargés depuis appareils_sauvegarde.json (9 appareils)
+[2026-03-28 15:29:16] <ACTION> Configuration système affichée
+[2026-03-28 15:29:16] <IMPORT/EXPORT> Données initiales chargées depuis appareils.json
